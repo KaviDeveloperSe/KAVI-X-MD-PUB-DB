@@ -1,4 +1,4 @@
 {
-  "movieImg": "https://files.catbox.moe/fjm13v.jpg",
-  "tvImg": "https://files.catbox.moe/fjm13v.jpg"
+  "movieImg": "https://i.ibb.co/k2HfPjrP/images-2.jpg",
+  "tvImg": "https://i.ibb.co/k2HfPjrP/images-2.jpg"
 }
